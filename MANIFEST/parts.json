@@ -1,0 +1,773 @@
+{
+ "release": "archive-v1",
+ "parts": [
+  {
+   "part": 1,
+   "asset": "g6_src_part_0001.tar.gz",
+   "size": 1404012217,
+   "sha256": "16fd0452589d24254c7397339649966ded8228262a3bbf2e58915c2779c9fa36",
+   "entries": 16202,
+   "src_bytes": 1782451443,
+   "index": "MANIFEST/part_0001.jsonl.gz"
+  },
+  {
+   "part": 2,
+   "asset": "g6_src_part_0002.tar.gz",
+   "size": 1659149077,
+   "sha256": "76374c878aae2567da369f42bd06e360ac28d48d42dfc26659aa277fb934807f",
+   "entries": 36606,
+   "src_bytes": 1781240379,
+   "index": "MANIFEST/part_0002.jsonl.gz"
+  },
+  {
+   "part": 3,
+   "asset": "g6_src_part_0003.tar.gz",
+   "size": 1335449675,
+   "sha256": "722b92f5db83c0afb97c40aaf7e01d7708fb1ee7e99c055d5ca3ceb016bef5ca",
+   "entries": 11394,
+   "src_bytes": 1782525940,
+   "index": "MANIFEST/part_0003.jsonl.gz"
+  },
+  {
+   "part": 4,
+   "asset": "g6_src_part_0004.tar.gz",
+   "size": 1832632786,
+   "sha256": "d7b3fc8804d9eea28d17eadc0f71979f16426ccb87aaed804591ee4690647f54",
+   "entries": 4840,
+   "src_bytes": 1782540530,
+   "index": "MANIFEST/part_0004.jsonl.gz"
+  },
+  {
+   "part": 5,
+   "asset": "g6_src_part_0005.tar.gz",
+   "size": 1856985085,
+   "sha256": "b241f1b503baa02da70cc49595a2759ef096be3ef18a4d18124d140ea83b01ec",
+   "entries": 5708,
+   "src_bytes": 1782215081,
+   "index": "MANIFEST/part_0005.jsonl.gz"
+  },
+  {
+   "part": 6,
+   "asset": "g6_src_part_0006.tar.gz",
+   "size": 1641113372,
+   "sha256": "9197dc54e6cf0306f1d67c19966293dc815df9facaa6ec94db3b5d2b9c95a6c5",
+   "entries": 7907,
+   "src_bytes": 1780008426,
+   "index": "MANIFEST/part_0006.jsonl.gz"
+  },
+  {
+   "part": 7,
+   "asset": "g6_src_part_0007.tar.gz",
+   "size": 1655408662,
+   "sha256": "2916190460f5f66e32e5ed237f52e852e56a8be5768e4264d4b25406f428df17",
+   "entries": 1617,
+   "src_bytes": 1774855134,
+   "index": "MANIFEST/part_0007.jsonl.gz"
+  },
+  {
+   "part": 8,
+   "asset": "g6_src_part_0008.tar.gz",
+   "size": 1773257798,
+   "sha256": "7b8a22e76f62e85a183e507a1ba92e926d7c2796bd23165e7abe4c569d4b9a59",
+   "entries": 4289,
+   "src_bytes": 1782525106,
+   "index": "MANIFEST/part_0008.jsonl.gz"
+  },
+  {
+   "part": 9,
+   "asset": "g6_src_part_0009.tar.gz",
+   "size": 1817753685,
+   "sha256": "ee0cb6a40165c10a50cf2e727176f108190bbbc28e30f8fc94200514bc00a3e1",
+   "entries": 3276,
+   "src_bytes": 1776393597,
+   "index": "MANIFEST/part_0009.jsonl.gz"
+  },
+  {
+   "part": 10,
+   "asset": "g6_src_part_0010.tar.gz",
+   "size": 1329482963,
+   "sha256": "e33bad7a65e0275db2ed64505bb60f75864842352865117f2b568bbaf198f81e",
+   "entries": 44966,
+   "src_bytes": 1760893009,
+   "index": "MANIFEST/part_0010.jsonl.gz"
+  },
+  {
+   "part": 11,
+   "asset": "g6_src_part_0011.tar.gz",
+   "size": 925675807,
+   "sha256": "f0630869bd055252eab6cbab30a4530b76de47cb8d6eaa297e3e83f664ce6e3d",
+   "entries": 1101,
+   "src_bytes": 1777682007,
+   "index": "MANIFEST/part_0011.jsonl.gz"
+  },
+  {
+   "part": 12,
+   "asset": "g6_src_part_0012.tar.gz",
+   "size": 923468451,
+   "sha256": "bac7bacf73455ce234ab555c0795816827814873a56571ab2aaaa4eda37bd12a",
+   "entries": 1059,
+   "src_bytes": 1781581971,
+   "index": "MANIFEST/part_0012.jsonl.gz"
+  },
+  {
+   "part": 13,
+   "asset": "g6_src_part_0013.tar.gz",
+   "size": 549865630,
+   "sha256": "b5d04d810d87c9c82e1fd3e4dceb6661808ca9af9e33f6b4eb3b5d0acf016f8a",
+   "entries": 2667,
+   "src_bytes": 1782476181,
+   "index": "MANIFEST/part_0013.jsonl.gz"
+  },
+  {
+   "part": 14,
+   "asset": "g6_src_part_0014.tar.gz",
+   "size": 536266037,
+   "sha256": "8f3f66460f8469854514e0790f185c546449a67496209c2b480802c1c8834dbb",
+   "entries": 1766,
+   "src_bytes": 1782022832,
+   "index": "MANIFEST/part_0014.jsonl.gz"
+  },
+  {
+   "part": 15,
+   "asset": "g6_src_part_0015.tar.gz",
+   "size": 697375440,
+   "sha256": "d9895bbee680fc797419842c4f550d791807f98b14e0048893dcbaa17ba534eb",
+   "entries": 1941,
+   "src_bytes": 1781832076,
+   "index": "MANIFEST/part_0015.jsonl.gz"
+  },
+  {
+   "part": 16,
+   "asset": "g6_src_part_0016.tar.gz",
+   "size": 548203457,
+   "sha256": "b5112edae65f75e12ea797f5c07cc0cb459b0f67035ef5fd502d9586d0e7bd2f",
+   "entries": 2284,
+   "src_bytes": 1781497941,
+   "index": "MANIFEST/part_0016.jsonl.gz"
+  },
+  {
+   "part": 17,
+   "asset": "g6_src_part_0017.tar.gz",
+   "size": 543339267,
+   "sha256": "c663a23c2765246918a7fec9212827159f779234c54850773dcef2e96e60e63f",
+   "entries": 2762,
+   "src_bytes": 1780585951,
+   "index": "MANIFEST/part_0017.jsonl.gz"
+  },
+  {
+   "part": 18,
+   "asset": "g6_src_part_0018.tar.gz",
+   "size": 505623215,
+   "sha256": "a12a11ea90da4dd22f6de3185e288bb54d90fb2e224b8a178f0363581da70eff",
+   "entries": 3042,
+   "src_bytes": 1781874008,
+   "index": "MANIFEST/part_0018.jsonl.gz"
+  },
+  {
+   "part": 19,
+   "asset": "g6_src_part_0019.tar.gz",
+   "size": 533315585,
+   "sha256": "c015fca57a702f278f1b4a1dba31790bcf5ba7294ebdc03a8c0f2fe776257126",
+   "entries": 3212,
+   "src_bytes": 1782491309,
+   "index": "MANIFEST/part_0019.jsonl.gz"
+  },
+  {
+   "part": 20,
+   "asset": "g6_src_part_0020.tar.gz",
+   "size": 531197866,
+   "sha256": "3a6e2bb5c73fde2588ff95499c4e6ff5e0104c282f1ec2775262be2e48e5ccb7",
+   "entries": 2623,
+   "src_bytes": 1782417335,
+   "index": "MANIFEST/part_0020.jsonl.gz"
+  },
+  {
+   "part": 21,
+   "asset": "g6_src_part_0021.tar.gz",
+   "size": 565443652,
+   "sha256": "2fa9005dde77d0d49f4aa17723f7497be0ac42c2b90ef26b14830d14d004639d",
+   "entries": 1830,
+   "src_bytes": 1780093564,
+   "index": "MANIFEST/part_0021.jsonl.gz"
+  },
+  {
+   "part": 22,
+   "asset": "g6_src_part_0022.tar.gz",
+   "size": 513841098,
+   "sha256": "901bf560ea49fa2cde820bab4e1098f7050f55bb8ffb1d2e44a45b5edfb5252f",
+   "entries": 1310,
+   "src_bytes": 1782273256,
+   "index": "MANIFEST/part_0022.jsonl.gz"
+  },
+  {
+   "part": 23,
+   "asset": "g6_src_part_0023.tar.gz",
+   "size": 565201116,
+   "sha256": "896c006021523be8e4318f613d63dcf68dfe96b66ebdbe10fcd46d3a1744f3d5",
+   "entries": 2107,
+   "src_bytes": 1781565880,
+   "index": "MANIFEST/part_0023.jsonl.gz"
+  },
+  {
+   "part": 24,
+   "asset": "g6_src_part_0024.tar.gz",
+   "size": 563241664,
+   "sha256": "397b1b1d18f9f8a8c1b4d0ea97007957707ab36174bc4f9ef7cbc9ea6f2a6c7c",
+   "entries": 2608,
+   "src_bytes": 1781369818,
+   "index": "MANIFEST/part_0024.jsonl.gz"
+  },
+  {
+   "part": 25,
+   "asset": "g6_src_part_0025.tar.gz",
+   "size": 592171055,
+   "sha256": "6eba65f4992ef286e91b6b7e52a41fc9f8801950d1cb559e11dec3426d9435ed",
+   "entries": 2221,
+   "src_bytes": 1769428120,
+   "index": "MANIFEST/part_0025.jsonl.gz"
+  },
+  {
+   "part": 26,
+   "asset": "g6_src_part_0026.tar.gz",
+   "size": 1043496583,
+   "sha256": "eee8d3279a63fa13ba72ba564f4dd0d5bda2d73153c9e8e1e065c84c9eefec7b",
+   "entries": 4373,
+   "src_bytes": 1767964062,
+   "index": "MANIFEST/part_0026.jsonl.gz"
+  },
+  {
+   "part": 27,
+   "asset": "g6_src_part_0027.tar.gz",
+   "size": 1056805126,
+   "sha256": "6bed9b37b556f2e3ee7bf2e4312a56d2fb43def275da2c25872258fdd902f9b7",
+   "entries": 3134,
+   "src_bytes": 1774860571,
+   "index": "MANIFEST/part_0027.jsonl.gz"
+  },
+  {
+   "part": 28,
+   "asset": "g6_src_part_0028.tar.gz",
+   "size": 1043523534,
+   "sha256": "6c020112d1e5afac15ffb0631ebec841dfc9f49a2b9b62862a5bb48ce08f6620",
+   "entries": 3096,
+   "src_bytes": 1768275749,
+   "index": "MANIFEST/part_0028.jsonl.gz"
+  },
+  {
+   "part": 29,
+   "asset": "g6_src_part_0029.tar.gz",
+   "size": 1081363324,
+   "sha256": "07129bc05d7b71fa3a76cfe25035da90d4ede8c7dbb58e0db626d9c14d4fad98",
+   "entries": 3678,
+   "src_bytes": 1765136140,
+   "index": "MANIFEST/part_0029.jsonl.gz"
+  },
+  {
+   "part": 30,
+   "asset": "g6_src_part_0030.tar.gz",
+   "size": 1110534073,
+   "sha256": "57957125fa8215ef0d13239aae734b5c05a6bd2c9a9a8a011bd6b223ba486d82",
+   "entries": 4475,
+   "src_bytes": 1780663965,
+   "index": "MANIFEST/part_0030.jsonl.gz"
+  },
+  {
+   "part": 31,
+   "asset": "g6_src_part_0031.tar.gz",
+   "size": 1087290459,
+   "sha256": "b3ab4942c88a73a8b596ca41086abcbe89e9c2bdfee69d9fa47552f1e07b1de4",
+   "entries": 3548,
+   "src_bytes": 1754376423,
+   "index": "MANIFEST/part_0031.jsonl.gz"
+  },
+  {
+   "part": 32,
+   "asset": "g6_src_part_0032.tar.gz",
+   "size": 1081557507,
+   "sha256": "75a9cd8c48f03b47a99e90fc127a2e566bffae1144984d12d76ca704ab2c182e",
+   "entries": 3159,
+   "src_bytes": 1778865035,
+   "index": "MANIFEST/part_0032.jsonl.gz"
+  },
+  {
+   "part": 33,
+   "asset": "g6_src_part_0033.tar.gz",
+   "size": 1101777724,
+   "sha256": "424c005c0f4904ce8bf55d416aca29ba1002dbafcdb43d8567f49cf61c129e12",
+   "entries": 4041,
+   "src_bytes": 1777292652,
+   "index": "MANIFEST/part_0033.jsonl.gz"
+  },
+  {
+   "part": 34,
+   "asset": "g6_src_part_0034.tar.gz",
+   "size": 1139970937,
+   "sha256": "cd7eb4e6ddb764831028e4116f5b0d7f0d76959c9c054c63a45bd2d52d858ad4",
+   "entries": 15814,
+   "src_bytes": 1782481022,
+   "index": "MANIFEST/part_0034.jsonl.gz"
+  },
+  {
+   "part": 35,
+   "asset": "g6_src_part_0035.tar.gz",
+   "size": 1274745170,
+   "sha256": "bde0afd9e199fa9171b10350df677fa6da97d692510fad46cd8bc1a53e9a678a",
+   "entries": 69638,
+   "src_bytes": 1781549563,
+   "index": "MANIFEST/part_0035.jsonl.gz"
+  },
+  {
+   "part": 36,
+   "asset": "g6_src_part_0036.tar.gz",
+   "size": 1749721239,
+   "sha256": "9f7950e03bb770a81815355cbcbb63d8f2ef97630e19f496773c38028b773003",
+   "entries": 10150,
+   "src_bytes": 1777208723,
+   "index": "MANIFEST/part_0036.jsonl.gz"
+  },
+  {
+   "part": 37,
+   "asset": "g6_src_part_0037.tar.gz",
+   "size": 625680027,
+   "sha256": "b235512c3ea30f9b799938d00a5224d8b987684534a3b786a496336293a9017f",
+   "entries": 19124,
+   "src_bytes": 1782279969,
+   "index": "MANIFEST/part_0037.jsonl.gz"
+  },
+  {
+   "part": 38,
+   "asset": "g6_src_part_0038.tar.gz",
+   "size": 665773166,
+   "sha256": "681d12c51a7e52cc16f014a24e4bcbc2be66ef509b0b078b81f2200422035b7b",
+   "entries": 30069,
+   "src_bytes": 1759123059,
+   "index": "MANIFEST/part_0038.jsonl.gz"
+  },
+  {
+   "part": 39,
+   "asset": "g6_src_part_0039.tar.gz",
+   "size": 782895214,
+   "sha256": "463a4aa250256611515a6885373b623927f99efb5cdfbd5985202cfafa1fa5f2",
+   "entries": 7575,
+   "src_bytes": 1772308843,
+   "index": "MANIFEST/part_0039.jsonl.gz"
+  },
+  {
+   "part": 40,
+   "asset": "g6_src_part_0040.tar.gz",
+   "size": 685920022,
+   "sha256": "87c64c1e1d9054e393fd0b9472279d2ae48ee91e43368a99f563d7717bbd2ed5",
+   "entries": 6866,
+   "src_bytes": 1711898468,
+   "index": "MANIFEST/part_0040.jsonl.gz"
+  },
+  {
+   "part": 41,
+   "asset": "g6_src_part_0041.tar.gz",
+   "size": 1413573828,
+   "sha256": "e063e3fbe00b13e0ebe7d0dd297dfc368d3ebede4f23d33625f0c97392668c15",
+   "entries": 8962,
+   "src_bytes": 1765119537,
+   "index": "MANIFEST/part_0041.jsonl.gz"
+  },
+  {
+   "part": 42,
+   "asset": "g6_src_part_0042.tar.gz",
+   "size": 826675730,
+   "sha256": "a5698754350a9c2429e33166866c4712e36cea931e51f93ef4056df15e3042e8",
+   "entries": 4223,
+   "src_bytes": 1781643617,
+   "index": "MANIFEST/part_0042.jsonl.gz"
+  },
+  {
+   "part": 43,
+   "asset": "g6_src_part_0043.tar.gz",
+   "size": 1109666423,
+   "sha256": "024370233db25b2959631dbbd7d8a6b312ea7b3c46164e992cea2fd5f8a44e8a",
+   "entries": 3587,
+   "src_bytes": 1762983846,
+   "index": "MANIFEST/part_0043.jsonl.gz"
+  },
+  {
+   "part": 44,
+   "asset": "g6_src_part_0044.tar.gz",
+   "size": 1433680672,
+   "sha256": "0fe8ddf21b3dedb452b75b7c04c7d167fb276931934b0e688c33d19aa3631ca6",
+   "entries": 12467,
+   "src_bytes": 1782453220,
+   "index": "MANIFEST/part_0044.jsonl.gz"
+  },
+  {
+   "part": 45,
+   "asset": "g6_src_part_0045.tar.gz",
+   "size": 1377085577,
+   "sha256": "0dd30fc8098d870cd2cc1486c3ad7e761f4af65d510b07b02dc8695b6df311da",
+   "entries": 4403,
+   "src_bytes": 1782544667,
+   "index": "MANIFEST/part_0045.jsonl.gz"
+  },
+  {
+   "part": 46,
+   "asset": "g6_src_part_0046.tar.gz",
+   "size": 1459153244,
+   "sha256": "19fa204968656abb896bd0fc112d5aa657db2f51c60f6aa792af2b63ec91fbc6",
+   "entries": 11590,
+   "src_bytes": 1780058723,
+   "index": "MANIFEST/part_0046.jsonl.gz"
+  },
+  {
+   "part": 47,
+   "asset": "g6_src_part_0047.tar.gz",
+   "size": 1695805147,
+   "sha256": "1d8145f40119194afba3284cae73b0feaee3ce0f86b8fe714c561e585cd41f61",
+   "entries": 7255,
+   "src_bytes": 1780121678,
+   "index": "MANIFEST/part_0047.jsonl.gz"
+  },
+  {
+   "part": 48,
+   "asset": "g6_src_part_0048.tar.gz",
+   "size": 1585125367,
+   "sha256": "7dc566ebdd0bc3f2c5ed94960a2f9f4202aeb07759eeefc2d4f57297bdaf7168",
+   "entries": 7560,
+   "src_bytes": 1782449036,
+   "index": "MANIFEST/part_0048.jsonl.gz"
+  },
+  {
+   "part": 49,
+   "asset": "g6_src_part_0049.tar.gz",
+   "size": 1587268694,
+   "sha256": "03d0f9a9173d4f327e4a34c387b1efcb7e8be3314ba69703c149235041ac7978",
+   "entries": 13161,
+   "src_bytes": 1782533912,
+   "index": "MANIFEST/part_0049.jsonl.gz"
+  },
+  {
+   "part": 50,
+   "asset": "g6_src_part_0050.tar.gz",
+   "size": 1429358726,
+   "sha256": "76e9c7aa0b3808b4de684802c98fb302ad76498c1b8fd68028a58332e22ce5eb",
+   "entries": 5998,
+   "src_bytes": 1782577080,
+   "index": "MANIFEST/part_0050.jsonl.gz"
+  },
+  {
+   "part": 51,
+   "asset": "g6_src_part_0051.tar.gz",
+   "size": 795907428,
+   "sha256": "dda5fe376c83ac505a648ba4fa8601c2bea25c57c210e209cb1a64b41c29fd11",
+   "entries": 8764,
+   "src_bytes": 1782094006,
+   "index": "MANIFEST/part_0051.jsonl.gz"
+  },
+  {
+   "part": 52,
+   "asset": "g6_src_part_0052.tar.gz",
+   "size": 1190213197,
+   "sha256": "a0509730b16aca830a7987a18f5e76146f45556d4cc5e42655e3a967d1629d42",
+   "entries": 11120,
+   "src_bytes": 1782553271,
+   "index": "MANIFEST/part_0052.jsonl.gz"
+  },
+  {
+   "part": 53,
+   "asset": "g6_src_part_0053.tar.gz",
+   "size": 1342668699,
+   "sha256": "bcbb657423bb4349123f20c9ab52f1992cb5ade6e6b333d49d7ae5edd292bc38",
+   "entries": 9634,
+   "src_bytes": 1644576798,
+   "index": "MANIFEST/part_0053.jsonl.gz"
+  },
+  {
+   "part": 54,
+   "asset": "g6_src_part_0054.tar.gz",
+   "size": 609917627,
+   "sha256": "6496ea1a582eefbd851a862152f0ce5068be65c977370ddabbac6ab7c7248da6",
+   "entries": 1335,
+   "src_bytes": 1779106030,
+   "index": "MANIFEST/part_0054.jsonl.gz"
+  },
+  {
+   "part": 55,
+   "asset": "g6_src_part_0055.tar.gz",
+   "size": 865189634,
+   "sha256": "6660033eb0e05fccc34cf2f4a985e19f8db6a587f3e5aa1c67ee13d974fb08a0",
+   "entries": 10162,
+   "src_bytes": 1781724835,
+   "index": "MANIFEST/part_0055.jsonl.gz"
+  },
+  {
+   "part": 56,
+   "asset": "g6_src_part_0056.tar.gz",
+   "size": 1043942203,
+   "sha256": "b9e3f9af04ba50103b49d6a150224048118b6d4d8f2cc8e9cd43a5c862867a67",
+   "entries": 6600,
+   "src_bytes": 1782571352,
+   "index": "MANIFEST/part_0056.jsonl.gz"
+  },
+  {
+   "part": 57,
+   "asset": "g6_src_part_0057.tar.gz",
+   "size": 1055722794,
+   "sha256": "ecc38a25fa500f3a97b6ba47ec729fd4701986828434e399f59ce665dfadb5b5",
+   "entries": 5277,
+   "src_bytes": 1782470716,
+   "index": "MANIFEST/part_0057.jsonl.gz"
+  },
+  {
+   "part": 58,
+   "asset": "g6_src_part_0058.tar.gz",
+   "size": 1085402163,
+   "sha256": "0d3ba65f30511d300c9fc7bae38509031f87f6781552f990e57a545a07b9d80a",
+   "entries": 7106,
+   "src_bytes": 1781615092,
+   "index": "MANIFEST/part_0058.jsonl.gz"
+  },
+  {
+   "part": 59,
+   "asset": "g6_src_part_0059.tar.gz",
+   "size": 1087421105,
+   "sha256": "486b8e714f64f5e5e92af224626f30f8d01ff527bb9939572787820b2061fdf0",
+   "entries": 7959,
+   "src_bytes": 1780783288,
+   "index": "MANIFEST/part_0059.jsonl.gz"
+  },
+  {
+   "part": 60,
+   "asset": "g6_src_part_0060.tar.gz",
+   "size": 1094534237,
+   "sha256": "dc0c8aac62d641f76fb35cbe3f697e434e5a078a198a94e4e03b9f1201b8517a",
+   "entries": 7527,
+   "src_bytes": 1782578540,
+   "index": "MANIFEST/part_0060.jsonl.gz"
+  },
+  {
+   "part": 61,
+   "asset": "g6_src_part_0061.tar.gz",
+   "size": 1215950138,
+   "sha256": "57e15583ecaaa9d3966f264f0ac375101578910843fe4f5a233c6805d8b3d8ec",
+   "entries": 11450,
+   "src_bytes": 1782410596,
+   "index": "MANIFEST/part_0061.jsonl.gz"
+  },
+  {
+   "part": 62,
+   "asset": "g6_src_part_0062.tar.gz",
+   "size": 1262567804,
+   "sha256": "ff5a0aa2708aa62201ab697ff305bdf36103326e579d4509f8de6240b7db603d",
+   "entries": 10001,
+   "src_bytes": 1782249552,
+   "index": "MANIFEST/part_0062.jsonl.gz"
+  },
+  {
+   "part": 63,
+   "asset": "g6_src_part_0063.tar.gz",
+   "size": 1281493462,
+   "sha256": "7442e655b0b8f6190dd6d49cd3513e458ceed8dff9f420d2538161f95131dd7d",
+   "entries": 9865,
+   "src_bytes": 1782505148,
+   "index": "MANIFEST/part_0063.jsonl.gz"
+  },
+  {
+   "part": 64,
+   "asset": "g6_src_part_0064.tar.gz",
+   "size": 1243706414,
+   "sha256": "e63b6c7fd80eee6e036e259df7eaa3d826986ab98dac23008b8635aefc7da7ce",
+   "entries": 11994,
+   "src_bytes": 1782474236,
+   "index": "MANIFEST/part_0064.jsonl.gz"
+  },
+  {
+   "part": 65,
+   "asset": "g6_src_part_0065.tar.gz",
+   "size": 880589242,
+   "sha256": "9ba410539ccd2514682edf0642c9b90105b4e6a4ef044338f0dbfa46677819d3",
+   "entries": 9127,
+   "src_bytes": 1238282592,
+   "index": "MANIFEST/part_0065.jsonl.gz"
+  },
+  {
+   "part": 66,
+   "asset": "g6_src_part_0066.tar.gz",
+   "size": 420839257,
+   "sha256": "a6b8de97d519ff42f03bf66e161195d90fc80ce9f8ad991223eceb51d13dd5c0",
+   "entries": 9,
+   "src_bytes": 1654298676,
+   "index": "MANIFEST/part_0066.jsonl.gz"
+  },
+  {
+   "part": 67,
+   "asset": "g6_src_part_0067.tar.gz",
+   "size": 550411982,
+   "sha256": "111d833881c79ff9228076b5c66b7d5233723cf314311a04f51c5d2e478986d3",
+   "entries": 7511,
+   "src_bytes": 1782178212,
+   "index": "MANIFEST/part_0067.jsonl.gz"
+  },
+  {
+   "part": 68,
+   "asset": "g6_src_part_0068.tar.gz",
+   "size": 973606797,
+   "sha256": "1ec4ef75fa88034be61a576007b923c2ad36d7ae917f67a6a3893da6e6e939b9",
+   "entries": 11176,
+   "src_bytes": 1781863964,
+   "index": "MANIFEST/part_0068.jsonl.gz"
+  },
+  {
+   "part": 69,
+   "asset": "g6_src_part_0069.tar.gz",
+   "size": 1071159557,
+   "sha256": "45c30926986004104bf166485a35b9918450f4268a988ae9a76371d967691e2f",
+   "entries": 4837,
+   "src_bytes": 1782413416,
+   "index": "MANIFEST/part_0069.jsonl.gz"
+  },
+  {
+   "part": 70,
+   "asset": "g6_src_part_0070.tar.gz",
+   "size": 870745154,
+   "sha256": "fd9ff27b69a86ff42063c7612add7edd0089d44a8657f648eb03ca320a254da4",
+   "entries": 9467,
+   "src_bytes": 1782577098,
+   "index": "MANIFEST/part_0070.jsonl.gz"
+  },
+  {
+   "part": 71,
+   "asset": "g6_src_part_0071.tar.gz",
+   "size": 307887435,
+   "sha256": "d12b8f88a3869b08cd631cc5dd0488a205be96763c2f2834b0476949aa332e6c",
+   "entries": 16855,
+   "src_bytes": 1782295964,
+   "index": "MANIFEST/part_0071.jsonl.gz"
+  },
+  {
+   "part": 72,
+   "asset": "g6_src_part_0072.tar.gz",
+   "size": 99409739,
+   "sha256": "35af70220629e1754242703c33a0b4b2b9d31efdc895c90dfa3710bc173b23fd",
+   "entries": 6933,
+   "src_bytes": 558379931,
+   "index": "MANIFEST/part_0072.jsonl.gz"
+  },
+  {
+   "part": 73,
+   "asset": "g6_src_part_0073.tar.gz",
+   "size": 1113090508,
+   "sha256": "e283159120a472088d715e3a4489121fe5b3645460e4adc21e92c143fb0ac824",
+   "entries": 1,
+   "src_bytes": 1258291200,
+   "index": "MANIFEST/part_0073.jsonl.gz"
+  },
+  {
+   "part": 74,
+   "asset": "g6_src_part_0074.tar.gz",
+   "size": 1117391851,
+   "sha256": "866b9c6a6f07dc62ac49d3d7bb4bafaf86feb9d48021c0339e1b8ef448f1e3de",
+   "entries": 1,
+   "src_bytes": 1258291200,
+   "index": "MANIFEST/part_0074.jsonl.gz"
+  },
+  {
+   "part": 75,
+   "asset": "g6_src_part_0075.tar.gz",
+   "size": 1126085006,
+   "sha256": "e50a901b19020c2d6adaf395ae51f54c31a0aa06b909d96c31c55ba7d800d83d",
+   "entries": 1,
+   "src_bytes": 1258291200,
+   "index": "MANIFEST/part_0075.jsonl.gz"
+  },
+  {
+   "part": 76,
+   "asset": "g6_src_part_0076.tar.gz",
+   "size": 1476128207,
+   "sha256": "7d7e3a0e1d3a90627d520b515049812bc35a6dab650e108ed758e9ffea7af1cf",
+   "entries": 3,
+   "src_bytes": 1759546284,
+   "index": "MANIFEST/part_0076.jsonl.gz"
+  },
+  {
+   "part": 77,
+   "asset": "g6_src_part_0077.tar.gz",
+   "size": 434271792,
+   "sha256": "bd54a104a08d3a49dc9d19c23c73df5cdd0b08dcb654eeb9e814fbecb883fe6b",
+   "entries": 16273,
+   "src_bytes": 1782495673,
+   "index": "MANIFEST/part_0077.jsonl.gz"
+  },
+  {
+   "part": 78,
+   "asset": "g6_src_part_0078.tar.gz",
+   "size": 495047492,
+   "sha256": "6bb0a8ad513d91547d11787178399b152718a53fd5fa9ab239657cbab6158909",
+   "entries": 13251,
+   "src_bytes": 1781583572,
+   "index": "MANIFEST/part_0078.jsonl.gz"
+  },
+  {
+   "part": 79,
+   "asset": "g6_src_part_0079.tar.gz",
+   "size": 711644660,
+   "sha256": "8f926c53cee42cadc601545f2b1539db6b30e96580f7c834f4109cf27f9d957f",
+   "entries": 1921,
+   "src_bytes": 1281875914,
+   "index": "MANIFEST/part_0079.jsonl.gz"
+  },
+  {
+   "part": 80,
+   "asset": "g6_src_part_0080.tar.gz",
+   "size": 174303806,
+   "sha256": "20a1dde51e27e32620944bcc3a66c7aa5e2c52a30ef4b7ec1a0e5cdef41f0220",
+   "entries": 1,
+   "src_bytes": 1258290877,
+   "index": "MANIFEST/part_0080.jsonl.gz"
+  },
+  {
+   "part": 81,
+   "asset": "g6_src_part_0081.tar.gz",
+   "size": 173529518,
+   "sha256": "c8bc53700496e44929695f1a1d6c647b503157a85f752aa2cb452a401bfe423b",
+   "entries": 1,
+   "src_bytes": 1258291013,
+   "index": "MANIFEST/part_0081.jsonl.gz"
+  },
+  {
+   "part": 82,
+   "asset": "g6_src_part_0082.tar.gz",
+   "size": 178756246,
+   "sha256": "7d426fd359f8ed27190947839639600985119dc6a657fba4b1f26365021d58a2",
+   "entries": 1,
+   "src_bytes": 1258291107,
+   "index": "MANIFEST/part_0082.jsonl.gz"
+  },
+  {
+   "part": 83,
+   "asset": "g6_src_part_0083.tar.gz",
+   "size": 226609745,
+   "sha256": "50c4a9be0e035fad38b85ac29fd78d886a2453feb468d2dd085b40036ba97031",
+   "entries": 2,
+   "src_bytes": 1587486476,
+   "index": "MANIFEST/part_0083.jsonl.gz"
+  },
+  {
+   "part": 84,
+   "asset": "g6_src_part_0084.tar.gz",
+   "size": 117471781,
+   "sha256": "f2115e16af7e7f121d31ccd2224fa2d4f06f845b24518fae8587e1e4e2a4e842",
+   "entries": 1,
+   "src_bytes": 1258288850,
+   "index": "MANIFEST/part_0084.jsonl.gz"
+  },
+  {
+   "part": 85,
+   "asset": "g6_src_part_0085.tar.gz",
+   "size": 146185589,
+   "sha256": "4c8a36bb67e72fcc85ea9337ad4e56f887870e851bc1d7c7e059137fd4ff4168",
+   "entries": 2,
+   "src_bytes": 1411363712,
+   "index": "MANIFEST/part_0085.jsonl.gz"
+  }
+ ],
+ "total_parts": 85,
+ "total_files": 653443,
+ "total_bytes": 144396000845
+}

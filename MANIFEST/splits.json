@@ -1,0 +1,32 @@
+[
+ {
+  "dst": "tools/out/world/coverpoints/points.jsonl",
+  "size": 5362359473,
+  "pieces": [
+   "tools/out/world/coverpoints/points.jsonl.g6part000",
+   "tools/out/world/coverpoints/points.jsonl.g6part001",
+   "tools/out/world/coverpoints/points.jsonl.g6part002",
+   "tools/out/world/coverpoints/points.jsonl.g6part003",
+   "tools/out/world/coverpoints/points.jsonl.g6part004"
+  ]
+ },
+ {
+  "dst": "tools/out/world/lights/levels/world.jsonl",
+  "size": 2669652562,
+  "pieces": [
+   "tools/out/world/lights/levels/world.jsonl.g6part000",
+   "tools/out/world/lights/levels/world.jsonl.g6part001",
+   "tools/out/world/lights/levels/world.jsonl.g6part002"
+  ]
+ },
+ {
+  "dst": "tools/out/world/placements/levels/batch_grass.bin",
+  "size": 4389682560,
+  "pieces": [
+   "tools/out/world/placements/levels/batch_grass.bin.g6part000",
+   "tools/out/world/placements/levels/batch_grass.bin.g6part001",
+   "tools/out/world/placements/levels/batch_grass.bin.g6part002",
+   "tools/out/world/placements/levels/batch_grass.bin.g6part003"
+  ]
+ }
+]
